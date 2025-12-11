@@ -1,90 +1,67 @@
-/* Basic Reset and Body Styling */
 body {
     font-family: Arial, sans-serif;
-    margin: 50;
-    background-color: #c4bebe; 
+    margin: 0;
+    background-color: #f4f4f4; 
     display: flex;
     justify-content: center; 
-    padding-top: 10px;
+    padding-top: 50px;
 }
-
-/* Outer Container to mimic the screenshot's borders */
 .output-container {
-    width: 90%; 
-    max-width: 1000px;
-    border: 1px solid #ccc;
+    width: 80%; 
+    max-width: 790px;
+    border: 1px solid #ccc; 
     background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
-
-/* Header/Navigation Bar Styling */
 .navbar {
     background-color: #333; 
     color: white;
     text-align: center;
-    padding: 30px 0;
+    padding: 15px 0;
 }
-
 .logo {
     margin: 0;
-    font-size: 1.8em;3
+    font-size: 1.8em;
 }
-
-/* Product Section Layout */
 .product-container {
-    padding: 30px;
+    padding: 40px;
     text-align: center; 
 }
-
-/* Product Image Styling */
 .product-image {
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
-
 .tshirt-img {
-    width: 250px; /* Adjust size of the t-shirt graphic */
+    width: 150px;
     height: auto;
-    /* This styling is to mimic the simple, solid color shape in your image */
     background-color: darkgreen;
-    /* You would use an actual image here, but for the shape, we can use a placeholder */
     display: block;
-    margin: 0 auto; /* Center the image placeholder */
+    margin: 0 auto; 
 }
-
-/* Product Details Text */
 .product-name {
     font-size: 1.5em;
     margin-bottom: 5px;
     color: #333;
 }
-
 .product-description {
     font-size: 0.9em;
     color: #666;
     margin-bottom: 15px;
 }
-
-/* Price Styling */
 .price-section {
     margin-bottom: 25px;
 }
-
 .price-original {
     font-size: 1.5em;
     font-weight: bold;
     color: #333;
     margin-right: 10px;
 }
-
-/* Optional: Adding a strikethrough for a previous price */
 .price-discount {
     font-size: 1.2em;
     color: #e74c3c; 
     text-decoration: line-through;
 }
-
-
-/* Add to Cart Button Styling */
-.add-cart {
+.add-to-cart-btn {
     background-color: #007bff; 
     color: white;
     border: none;
@@ -93,10 +70,9 @@ body {
     cursor: pointer;
     border-radius: 4px;
     transition: background-color 0.3s;
-    width: 80%;
-    max-width: 400px;
+    width: 80%; 
+    max-width: 400px; 
 }
-
-.add-cart {
-    background-color: #0056b3;
+.add-to-cart-btn:hover {
+    background-color: #0056b3; 
 }
